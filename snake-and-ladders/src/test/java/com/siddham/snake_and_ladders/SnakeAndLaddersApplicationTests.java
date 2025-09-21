@@ -1,0 +1,13 @@
+package com.siddham.snake_and_ladders;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SnakeAndLaddersApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
