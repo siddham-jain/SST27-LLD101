@@ -69,18 +69,21 @@ namespace models {
     -VehicleType vehicleType
   }
 
-  enum VehicleType {
-    CAR
-    BIKE
-    BUS
-    CYCLE
-  }
+}
 
-  enum SlotType {
-    SMALL
-    MEDIUM
-    BIG
-  }
+class VehicleType {
+  <<enumeration>>
+  CAR
+  BIKE
+  BUS
+  CYCLE
+}
+
+class SlotType {
+  <<enumeration>>
+  SMALL
+  MEDIUM
+  BIG
 }
 
 namespace decorators {
@@ -143,8 +146,8 @@ models.ParkingFloor "1" *-- "many" models.ParkingSlot : contains
 models.Ticket "1" o-- "1" models.Vehicle : vehicle
 models.Ticket "1" o-- "1" models.ParkingSlot : slot
 models.ParkingLot "1" o-- "many" models.Ticket : activeTickets
-models.Vehicle o-- models.VehicleType
-models.ParkingSlot o-- models.SlotType
+models.Vehicle o-- VehicleType
+models.ParkingSlot o-- SlotType
 
 decorators.VehicleDecorator <|-- decorators.ElectricVehicleDecorator
 models.Vehicle <|-- decorators.VehicleDecorator
