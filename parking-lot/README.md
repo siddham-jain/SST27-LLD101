@@ -44,7 +44,7 @@ namespace models {
     +vacate()
   }
 
-  class "ParkingSlot.ParkingSlotBuilder" as ParkingSlotBuilder {
+  class ParkingSlotBuilder {
     -int slot_id
     -SlotType slotType
     -boolean isAvailable
